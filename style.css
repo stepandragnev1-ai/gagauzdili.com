@@ -268,3 +268,11 @@ footer nav a{padding:8px 0;}
   .food td:nth-child(2){font-weight:500;}
   .ety td:nth-child(3){grid-column:1/-1;color:var(--soft);}
 }
+
+/* Приложение */
+#app{background:var(--blue-soft);padding:44px 0;}
+#app .wrap{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:28px;align-items:center;}
+#app img{border-radius:22px;display:block;}
+#app h2{font-size:clamp(1.6rem,4vw,2.1rem);}
+#app p{margin-top:8px;max-width:60ch;}
+@media(max-width:640px){#app .wrap{grid-template-columns:minmax(0,1fr);gap:18px;}#app img{width:72px;height:72px;border-radius:17px;}}
