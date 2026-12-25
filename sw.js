@@ -1,7 +1,7 @@
 // Работа без интернета: страницы сначала из сети, при её отсутствии из памяти телефона
-const CACHE = 'gd-2';
+const CACHE = 'gd-3';
 const FILES = ['/', '/kolada.html', '/starina.html', '/folklor.html', '/prazdniki.html', '/slova.html', '/frazy.html',
-  '/style.css', '/app.js', '/manifest.webmanifest', '/flag.webp', '/calendar.webp', '/icon-192.png',
+  '/style.css', '/app.js', '/manifest.webmanifest', '/flag.webp', '/calendar.webp', '/wolf-192.png', '/wolf-tab.png',
   '/legenda-1902.webp', '/hederlez-1902.webp', '/moshkov-1902.webp'];
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
