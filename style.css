@@ -178,8 +178,8 @@ footer{background:var(--blue-deep);color:#fff;text-align:center;padding:28px 24p
 .hub a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;color:var(--ink);text-decoration:none;}
 .hub a:hover{border-color:var(--blue);background:var(--blue-soft);}
 .hub b{display:block;font:700 1.5rem/1.2 var(--serif);color:var(--blue);margin-bottom:4px;}
-.hub a:first-child{grid-column:1/-1;background:var(--blue);border-color:var(--blue);color:#fff;}
-.hub a:first-child b{color:#fff;font-size:1.9rem;}
+.hub a:first-child{background:var(--blue);border-color:var(--blue);color:#fff;}
+.hub a:first-child b{color:#fff;}
 .hub a:first-child:hover{background:var(--blue-deep);}
 .say{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center;}
 .say .g{font:700 clamp(1.5rem,4vw,2rem)/1.2 var(--serif);color:var(--red);}
@@ -281,3 +281,54 @@ footer nav a{padding:8px 0;}
 #installHow{scroll-margin:90px;}
 .get{display:none;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:700;min-height:44px;padding:0 18px;}
 @media(max-width:640px){#app .btn{grid-column:1/-1;}.get{display:block;}}
+
+/* Праздники */
+#season{background:var(--red);color:#fff;padding:30px 0;}
+#season .wrap{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px 26px;align-items:center;}
+#season svg{width:84px;display:block;}
+#season h2{font-size:clamp(1.9rem,5vw,2.7rem);}
+#season p{margin-top:6px;font-size:1.1rem;}
+.season-go{display:flex;flex-direction:column;align-items:center;gap:4px;}
+#season .btn{background:#fff;color:var(--red);}
+#season .btn:hover{background:#FBE7E9;}
+a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;}
+.more-link{color:#fff;min-height:44px;display:flex;align-items:center;}
+.fest-head{background:var(--red);}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:28px;}
+.doc .jump a{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:0 18px;min-height:44px;display:flex;align-items:center;text-decoration:none;}
+.jump a:hover{border-color:var(--blue);}
+.doc h3.sn{margin-top:38px;color:var(--red);}
+.doc h3.sn+p{margin-top:6px;}
+.lines{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 26px;max-width:900px;}
+.ln{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;padding:16px 0;}
+.ln+.ln{border-top:1px solid var(--line);}
+.ln .verse.ru{line-height:1.76;}
+/* YouTube */
+.yt{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:8px;color:#fff;text-decoration:none;margin-left:auto;margin-right:10px;}
+.yt:hover{background:rgba(255,255,255,.12);}
+.yt svg{width:28px;height:20px;}
+#channel{padding:26px 0;background:var(--card);border-block:1px solid var(--line);}
+#channel .wrap{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:14px 20px;align-items:center;}
+#channel svg{width:62px;display:block;}
+#channel h2{font-size:1.5rem;}
+#channel p{color:var(--soft);}
+/* Найдено на сайте */
+.found{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px;}
+.found a{display:flex;flex-direction:column;justify-content:center;background:var(--blue-soft);border:1px solid transparent;border-radius:12px;padding:12px 18px;color:var(--ink);text-decoration:none;min-height:56px;overflow-wrap:anywhere;}
+.found a:hover{border-color:var(--blue);}
+.found b{font:700 1.25rem/1.25 var(--serif);color:var(--blue);}
+.found .tx{background:var(--card);border-color:var(--line);}
+.found small{color:var(--soft);font-size:.95rem;}
+@media(max-width:640px){
+  #season{padding:22px 0;}
+  #season .wrap{grid-template-columns:52px minmax(0,1fr);gap:12px 16px;}
+  #season svg{width:52px;}
+  .season-go{grid-column:1/-1;flex-direction:row;gap:16px;}
+  .season-go .btn{flex:1;padding:0 14px;}
+  .ln{grid-template-columns:minmax(0,1fr);}
+  .ln .verse.ru{line-height:1.5;color:var(--soft);}
+  .lines{padding:4px 18px;}
+  .found{grid-template-columns:minmax(0,1fr);}
+  .yt{padding:0 8px;margin-right:4px;}.yt span{display:none;}
+  #channel .btn{grid-column:1/-1;}
+}
