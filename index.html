@@ -28,7 +28,8 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#hero">Гагауз Дили</a>
+  <a class="logo" href="#top">Гагауз Дили</a>
+  <a class="yt" href="https://www.youtube.com/@GAGAUZ_WORLD" target="_blank" rel="noopener" aria-label="Наш канал на YouTube"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="m11 5.500 8 4.500-8 4.500z" fill="#C41E2E"/></svg><span>YouTube</span></a>
   <button class="get" id="installTop" aria-label="Скачать приложение">Скачать</button>
   <nav class="menu" aria-label="Разделы">
     <a href="#words"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 21h16"/></svg>Словарь</a>
@@ -39,13 +40,18 @@
 </div></header>
 
 <main>
+<section id="season" aria-label="Праздник" hidden><div class="wrap">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#FFD21F" d="M50 0 62 21 85 15 79 38 100 50 79 62 85 85 62 79 50 100 38 79 15 85 21 62 0 50 21 38 15 15 38 21z"/><circle cx="50" cy="50" r="13" fill="#C41E2E"/></svg>
+  <div><h2 id="seasonG" lang="gag"></h2><p id="seasonR"></p></div>
+  <div class="season-go"><a class="btn" id="seasonGo" href="kolada.html">Колядки с переводом</a><a class="more-link" href="kolada.html#pojelaniya">Как поздравить</a></div>
+</div></section>
 <section id="hero"><div class="wrap hero-grid">
   <div>
     <h1>Язык живёт, пока его помнят</h1>
     <p class="intro">Гагаузские слова с переводом, традиционный календарь и викторина для молодёжи и диаспоры.</p>
     <form class="search" id="heroSearch" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-      <input type="search" enterkeyhint="search" autocomplete="off" aria-label="Найти слово" placeholder="Сердце или ürek">
+      <input type="search" enterkeyhint="search" autocomplete="off" aria-label="Поиск по сайту" placeholder="Сердце, ürek, колядки">
       <button class="search-go">Найти</button>
     </form>
   </div>
@@ -69,11 +75,11 @@
 
 <section id="words"><span id="vocab"></span><div class="wrap">
   <h2>Словарь</h2>
-  <p class="lead">Ищите по-русски или по-гагаузски. Нажмите на слово, чтобы узнать о нём больше.</p>
+  <p class="lead">Ищите по-русски или по-гагаузски: слово, праздник, колядку, пословицу. Нажмите на слово, чтобы узнать о нём больше.</p>
   <div class="tools" id="tools">
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-      <input type="search" id="q" enterkeyhint="search" autocomplete="off" aria-label="Поиск по словарю" placeholder="Поиск">
+      <input type="search" id="q" enterkeyhint="search" autocomplete="off" aria-label="Поиск по словарю и сайту" placeholder="Слово или тема">
       <button class="search-clear" id="qClear" aria-label="Очистить поиск" hidden>×</button>
     </div>
     <div class="seg" role="group" aria-label="Вид">
@@ -82,10 +88,11 @@
     </div>
   </div>
   <div class="chips scroll" id="tags" role="group" aria-label="Тема"></div>
+  <div class="found" id="found" aria-live="polite" hidden></div>
   <p class="count" id="count" aria-live="polite"></p>
   <div class="list" id="list"></div>
   <button class="btn alt more" id="more" hidden></button>
-  <div class="empty" id="empty" hidden>Такого слова пока нет. Проверьте написание или попробуйте другую тему.</div>
+  <div class="empty" id="empty" hidden>Ничего не нашлось. Проверьте написание или попробуйте другое слово.</div>
   <div class="cards" id="cards" hidden>
     <button class="flip" id="flip"></button>
     <div class="cards-nav">
@@ -132,10 +139,17 @@
   </div>
 </div></section>
 
+<section id="channel"><div class="wrap">
+  <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#C41E2E"/><path d="m11 5.500 8 4.500-8 4.500z" fill="#fff"/></svg>
+  <div><h2>Мы на YouTube</h2><p>Канал GAGAUZ WORLD</p></div>
+  <a class="btn alt" href="https://www.youtube.com/@GAGAUZ_WORLD" target="_blank" rel="noopener">Открыть канал</a>
+</div></section>
+
 <section id="culture"><div class="wrap">
   <h2>Культура и старина</h2>
   <p class="lead">Старые тексты, пословицы, праздники и происхождение слов. Всё с источниками.</p>
   <div class="hub">
+    <a href="kolada.html"><b>Колядки и хей-хей</b>Песни и поздравления на Рождество и Старый Новый год с переводом</a>
     <a href="starina.html"><b>Старые тексты</b>Легенда о Хромом волке со страниц журнала 1902 года, небо, птицы и стол гагаузов сто лет назад</a>
     <a href="folklor.html"><b>Пословицы и загадки</b>Мудрость и шутки на гагаузском с переводом и песня на Лазареву субботу</a>
     <a href="prazdniki.html"><b>Праздники и обычаи</b>Хедерлез, Касым, Колада: что празднуют и как это было раньше</a>
@@ -158,7 +172,7 @@
   </div>
 </div></section>
 </main>
-<footer><nav aria-label="Культура"><a href="starina.html">Старые тексты</a><a href="folklor.html">Пословицы и загадки</a><a href="prazdniki.html">Праздники и обычаи</a><a href="slova.html">Откуда слово</a><a href="frazy.html">Фразы и числа</a><a href="/#about">О проекте</a></nav>Гагауз Дили. Сделано с любовью к родному языку</footer>
+<footer><nav aria-label="Культура"><a href="kolada.html">Колядки и хей-хей</a><a href="starina.html">Старые тексты</a><a href="folklor.html">Пословицы и загадки</a><a href="prazdniki.html">Праздники и обычаи</a><a href="slova.html">Откуда слово</a><a href="frazy.html">Фразы и числа</a><a href="/#about">О проекте</a><a href="https://www.youtube.com/@GAGAUZ_WORLD" target="_blank" rel="noopener">Наш YouTube</a></nav>Гагауз Дили. Сделано с любовью к родному языку</footer>
 <script>
 const words=[
   {cyr:"Ана",gag:"ana",ru:"Мать / Мама",alt:"Mamu",tag:"семья",meaning:"Одно из самых тёплых слов в любом языке. В гагаузской культуре мать — центр семьи и хранительница традиций."},
@@ -220,6 +234,12 @@ const words=[
   {gag:"çocuk",ru:"Мальчик",tag:"семья"},
   {gag:"kız",ru:"Девочка",tag:"семья"},
   {gag:"delikannı",ru:"Юноша",tag:"семья"},
+  {gag:"Kolada",cyr:"Колада",ru:"Рождество / Коляда",tag:"праздники",meaning:"Так называют и сам праздник, и обход домов с песнями."},
+  {gag:"koladacı",cyr:"Колададжы",ru:"Колядник",tag:"праздники",meaning:"Во множественном числе — koladacılar."},
+  {gag:"Eni Yıl",cyr:"Ени Йыл",ru:"Новый год",tag:"праздники",meaning:"Eni — новый, yıl — год."},
+  {gag:"survaki",cyr:"Сурваки",ru:"Новогодняя ветка",tag:"праздники",meaning:"Ветка с бумажными лентами. С ней дети поздравляют утром Нового года."},
+  {gag:"traka",cyr:"Трака",ru:"Колотушка",tag:"праздники",meaning:"Ею стучат, когда ходят «хей-хей» под Старый Новый год."},
+  {gag:"kolaç",cyr:"Колач",ru:"Калач",tag:"праздники",meaning:"Калачами одаривают колядников."},
 ];
 const months=[
   {gag:"Büük Ayı",ru:"Январь",note:"büük — большой"},
@@ -293,6 +313,16 @@ addEventListener('scroll',spy,{passive:true});
 
 // СЛОВО ДНЯ
 const now=new Date();
+// ПРАЗДНИЧНЫЙ БЛОК: сам появляется 15 декабря и уходит после 15 января
+(()=>{
+  const d=(now.getMonth()+1)*100+now.getDate();
+  const s=d===1231||d===101?['Eni Yılınız kutluca olsun!','С Новым годом! Впереди Рождество и Старый Новый год.','kolada.html','Колядки с переводом']
+    :d>=1215||d<=108?['Kolada geldi!','Коляда пришла! Рождественские песни и поздравления на гагаузском.','kolada.html#kolada','Колядки с переводом']
+    :d<=115?['Hêy-hêy!','Старый Новый год! «Трака-трака», сурва и поздравления на гагаузском.','kolada.html#hey-hey','Хей-хей с переводом']:null;
+  if(!s)return;
+  $('seasonG').textContent=s[0];$('seasonR').textContent=s[1];$('seasonGo').href=s[2];$('seasonGo').textContent=s[3];
+  $('season').hidden=false;
+})();
 const dayList=words.filter(w=>w.meaning);
 const day=dayList[Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/864e5)%dayList.length];
 $('dayWord').textContent=cap(day.gag);
@@ -305,6 +335,80 @@ const state={tag:'все',q:'',view:'list',i:0,back:false,full:false};
 const tags=['все',...new Set(all.map(w=>w.tag))];
 $('tags').innerHTML=tags.map(t=>`<button data-tag="${t}">${t[0].toUpperCase()+t.slice(1)}</button>`).join('');
 let shown=[];
+// ПОИСК ПО САЙТУ: темы и тексты страниц
+const topics=[
+  ['kolada.html','Колядки и хей-хей','Все песни и поздравления с переводом','колядки колядка коляда колада колядовать щедровки песни стихи стихотворение праздник зима kolada koladaci turku siir'],
+  ['kolada.html#kolada','Рождество, Kolada','Рождественские колядки','рождество рождественские христос мош крэчун kolada hristos krecun christmas'],
+  ['kolada.html#hey-hey','Хей-хей, Старый Новый год','«Трака-трака» и история хлеба','хей хэй эй старый новый год василий трака плугушор урэтура hey heyhey traka vasil eski eni yil'],
+  ['kolada.html#surva','Сурва','Новогодняя ветка и слова к ней','сурва сурваки суваки сурова посевание новый год surva survaki suvrak suraki eni yil'],
+  ['kolada.html#pojelaniya','Как поздравить по-гагаузски','С Рождеством и Новым годом','поздравить поздравление поздравления пожелания пожелание открытка рождеством новым годом kutlamak kutlu dua'],
+  ['kolada.html#obychai','Зимние обычаи','Гадания, пирог с монетой, коза','обычаи традиции гадания гадать коза крещение kapra yordan adet'],
+  ['frazy.html','Фразы','Поздороваться, поблагодарить, попрощаться','фразы разговорник привет здравствуйте добрый день утро вечер спасибо пожалуйста до свидания пока как дела selam merhaba'],
+  ['frazy.html','Числа до тысячи','Считаем по-гагаузски','числа цифры счет считать сколько один два три четыре пять шесть семь восемь девять десять сто тысяча sayi bir iki uc'],
+  ['folklor.html','Пословицы','С переводом','пословицы пословица поговорки поговорка мудрость soleyis soleyislar'],
+  ['folklor.html#bilmeyca','Загадки','С ответами','загадки загадка ответы bilmeyca bilmeycelar'],
+  ['prazdniki.html','Праздники и обычаи','Хедерлез, Касым и другие','праздники праздник обычаи традиции хедерлез касым пасха георгий дмитрий лазарь yortu bayram hederlez kasim paskella adet'],
+  ['starina.html','Старые тексты','Легенда о Хромом волке, старые буквы, газета','старые тексты легенда волк мошков газета алфавит буквы история еда птицы canavar masal gazeta'],
+  ['slova.html','Откуда слово','Происхождение слов','происхождение слов этимология турецкий арабский персидский греческий'],
+  ['#calendar','Календарь','Месяцы по-гагаузски','календарь месяц месяцы времена года kalendar ay'],
+  ['#quiz','Викторина','Десять вопросов','викторина игра тест проверить quiz oyun'],
+  ['#app','Приложение','На телефон и компьютер','приложение скачать установить телефон app android iphone'],
+  ['https://www.youtube.com/@GAGAUZ_WORLD','Наш YouTube','Канал GAGAUZ WORLD','ютуб ютюб youtube канал видео клип gagauz world']
+].map(([url,t,d,k])=>({url,t,d,keys:split(t+' '+k)}));
+function split(t){return fold(t).replace(/[^a-zа-яçşğöü0-9]+/g,' ').trim().split(' ').filter(Boolean);}
+// Слова, которые люди пишут в запросе, но искать по ним нечего
+const NOISE=new Set(split('как будет что такое это по на в во и о об с со к из про для мне хочу найти слово слова перевод перевести переводится означает значит сказать язык языке текст тексты hem için'));
+const tokens=q=>{const a=split(q),b=a.filter(t=>!NOISE.has(t)&&!/^(гагауз|gagauz)/.test(t));return b.length?b:a;};
+// Отрезаем русское окончание: колядку, колядками → коляд
+const stem=t=>/[а-я]/.test(t)&&t.length>4?t.slice(0,Math.max(4,t.length-(t.length>7?3:2))):t;
+const starts=(keys,t)=>keys.some(k=>k.startsWith(stem(t)));
+const near=(a,b)=>{ // одна опечатка
+  if(Math.abs(a.length-b.length)>1||a.length<4)return false;
+  let i=0;while(i<a.length&&a[i]===b[i])i++;
+  return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i);
+};
+all.forEach(w=>w.keys=split(w.key));
+function findWords(q){
+  const f=fold(q),t=tokens(q);
+  let r=all.filter(w=>w.key.includes(f));
+  if(!r.length)r=all.filter(w=>t.every(x=>w.key.includes(x)));
+  if(!r.length)r=all.filter(w=>t.every(x=>starts(w.keys,x)));
+  if(!r.length)r=all.filter(w=>t.every(x=>w.keys.some(k=>near(x,k))));
+  return r;
+}
+let pages=null;
+function loadPages(){
+  if(pages)return;
+  pages=[];
+  ['kolada','starina','folklor','prazdniki','slova','frazy'].forEach(async n=>{
+    try{
+      const doc=new DOMParser().parseFromString(await(await fetch(n+'.html')).text(),'text/html');
+      const name=doc.querySelector('h1').textContent;
+      doc.querySelectorAll('main section').forEach(s=>s.querySelectorAll('li,.ln,.riddle,tr,.fest,p:not(li p,.fest p,.riddle p)').forEach(e=>{
+        const kids=[...e.children].map(c=>c.textContent.trim()).filter(Boolean);
+        const text=(e.matches('.ln,tr,.fest')?kids.join(' — '):e.textContent.replace('Показать ответ',' — ')).replace(/\s+/g,' ').trim();
+        if(text)pages.push({url:n+'.html#'+s.id,name,text,keys:split(text)});
+      }));
+      if(state.q)render();
+    }catch(e){}
+  });
+}
+const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function renderFound(q){
+  if(fold(q).length<2){$('found').hidden=true;return 0;}
+  loadPages();
+  const t=tokens(q).filter(x=>x.length>1);
+  const has=k=>t.length&&t.every(x=>starts(k,x));
+  let tp=topics.filter(o=>has(o.keys));
+  if(!tp.length)tp=topics.filter(o=>t.length&&t.every(x=>o.keys.some(k=>near(x,k))));
+  tp=tp.slice(0,4);
+  const tx=pages.filter(o=>has(o.keys)).slice(0,4);
+  const out=u=>/^http/.test(u)?' target="_blank" rel="noopener"':'';
+  $('found').innerHTML=tp.map(o=>`<a href="${o.url}"${out(o.url)}><b>${o.t}</b><span>${o.d}</span></a>`).join('')
+    +tx.map(o=>`<a class="tx" href="${o.url}"><span>${esc(o.text.length>130?o.text.slice(0,130)+'…':o.text)}</span><small>${o.name}</small></a>`).join('');
+  $('found').hidden=!(tp.length+tx.length);
+  return tp.length+tx.length;
+}
 const plural=n=>{const a=n%10,b=n%100;return a===1&&b!==11?'слово':a>1&&a<5&&(b<12||b>14)?'слова':'слов';};
 function row(w){
   const inner=`<span class="g" lang="gag">${cap(w.gag)}${w.cyr?`<span class="c" lang="gag-Cyrl">${w.cyr}</span>`:''}</span><span class="r">${w.ru}${w.alt?`<small>также: ${w.alt}</small>`:''}</span>`;
@@ -312,13 +416,15 @@ function row(w){
 }
 function render(){
   const q=fold(state.q);
-  shown=all.filter(w=>(state.tag==='все'?q||w.tag!=='месяцы':w.tag===state.tag)&&(!q||w.key.includes(q)));
+  shown=(q?findWords(state.q):all).filter(w=>state.tag==='все'?q||w.tag!=='месяцы':w.tag===state.tag);
+  const found=renderFound(state.q);
   state.i=0;state.back=false;
   press('#tags button',b=>b.dataset.tag===state.tag);
   press('.seg button',b=>b.dataset.view===state.view);
   $('count').textContent=shown.length+' '+plural(shown.length);
   $('qClear').hidden=!state.q;
-  $('empty').hidden=shown.length>0;
+  $('empty').hidden=shown.length>0||found>0;
+  $('count').hidden=!shown.length&&found>0;
   $('list').hidden=state.view!=='list'||!shown.length;
   $('cards').hidden=state.view!=='cards'||!shown.length;
   const cut=state.view==='list'&&state.tag==='все'&&!q&&!state.full;
