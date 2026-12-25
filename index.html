@@ -46,7 +46,7 @@ section{padding:64px 0;}
 
 .top{position:sticky;top:0;z-index:20;background:var(--blue-deep);color:#fff;}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;}
-.logo{font:700 1.45rem var(--serif);color:#fff;text-decoration:none;}
+.logo{font:700 1.45rem/44px var(--serif);color:#fff;text-decoration:none;}
 .menu{display:flex;gap:6px;}
 .menu a{color:#fff;text-decoration:none;padding:9px 14px;border-radius:8px;}
 .menu a:hover{background:rgba(255,255,255,0.12);}
@@ -64,6 +64,9 @@ h1{font-size:clamp(2.6rem,6vw,4.2rem);}
 .search input::placeholder{color:var(--soft);opacity:1;}
 .search input::-webkit-search-cancel-button{display:none;}
 .search>svg{position:absolute;left:17px;top:18px;width:20px;height:20px;stroke:var(--soft);pointer-events:none;}
+.search-go{position:absolute;right:6px;top:6px;height:44px;padding:0 20px;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:700;}
+.search-go:hover{background:#A31724;}
+#heroSearch input{padding-right:104px;}
 .search-clear{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:1.6rem;line-height:1;}
 
 .day{background:#fff;color:var(--ink);border-radius:16px;padding:26px 28px;}
@@ -72,7 +75,7 @@ h1{font-size:clamp(2.6rem,6vw,4.2rem);}
 .day-ru{font-size:1.25rem;font-weight:700;margin:2px 0 10px;}
 .day p{color:var(--soft);}
 
-.tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;margin:26px 0 14px;}
+.tools{scroll-margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;margin:26px 0 14px;}
 .seg{display:inline-flex;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:4px;}
 .seg button{border:0;background:none;border-radius:8px;padding:0 20px;min-height:44px;}
 .seg button[aria-pressed=true]{background:var(--blue);color:#fff;}
@@ -141,6 +144,7 @@ h1{font-size:clamp(2.6rem,6vw,4.2rem);}
 .opts button:disabled{cursor:default;color:var(--soft);}
 .opts .right{border-color:var(--ok);background:var(--ok-soft);color:var(--ink)!important;font-weight:700;}
 .opts .wrong{border-color:var(--red);background:var(--bad-soft);color:var(--ink)!important;}
+.quiz .btn{scroll-margin-bottom:24px;}
 .fb{min-height:3em;margin-bottom:12px;}
 
 #about{background:var(--card);border-top:1px solid var(--line);}
@@ -156,6 +160,12 @@ footer{background:var(--blue-deep);color:#fff;text-align:center;padding:28px 24p
   .cal .months{order:-1;}
   .list{columns:1;}
   .quiz-grid{gap:18px;}
+}
+@media(max-height:500px) and (min-width:641px){
+  #hero{padding:22px 0;}
+  section{padding:28px 0;}
+  .top .wrap{height:48px;}
+  html{scroll-padding-top:56px;}
 }
 @media(max-width:640px){
   .wrap{padding:0 16px;}
@@ -179,8 +189,11 @@ footer{background:var(--blue-deep);color:#fff;text-align:center;padding:28px 24p
   .chips button{flex:none;}
   .months li{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:10px 12px;}
   .months .n{grid-column:1/-1;}
-  .quiz{padding:20px 16px;}
-  .opts{gap:10px;}
+  .quiz{padding:16px;}
+  .quiz .btn{scroll-margin-bottom:calc(80px + env(safe-area-inset-bottom));}
+  .quiz-word{margin-top:12px;font-size:2.2rem;}
+  .fb{min-height:0;}
+  .opts{gap:8px;margin:12px 0;}
   .opts button{padding:8px 12px;}
   .quiz .btn{width:100%;}
 }
@@ -204,7 +217,8 @@ footer{background:var(--blue-deep);color:#fff;text-align:center;padding:28px 24p
     <p class="intro">Гагаузские слова с переводом, традиционный календарь и викторина для молодёжи и диаспоры.</p>
     <form class="search" id="heroSearch" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-      <input type="search" enterkeyhint="search" autocomplete="off" aria-label="Найти слово" placeholder="Найти слово: сердце, ürek…">
+      <input type="search" enterkeyhint="search" autocomplete="off" aria-label="Найти слово" placeholder="Сердце или ürek">
+      <button class="search-go">Найти</button>
     </form>
   </div>
   <div class="day">
@@ -219,7 +233,7 @@ footer{background:var(--blue-deep);color:#fff;text-align:center;padding:28px 24p
 <section id="words"><span id="vocab"></span><div class="wrap">
   <h2>Словарь</h2>
   <p class="lead">Ищите по-русски или по-гагаузски. Нажмите на слово, чтобы узнать о нём больше.</p>
-  <div class="tools">
+  <div class="tools" id="tools">
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
       <input type="search" id="q" enterkeyhint="search" autocomplete="off" aria-label="Поиск по словарю" placeholder="Поиск">
@@ -383,6 +397,7 @@ const links=[...document.querySelectorAll('.menu a')];
 const spy=()=>{
   let cur='';
   links.forEach(a=>{const id=a.hash.slice(1);if($(id).getBoundingClientRect().top<innerHeight*0.4)cur=id;});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-8)cur=links.at(-1).hash.slice(1);
   links.forEach(a=>a.classList.toggle('active',a.hash==='#'+cur));
 };
 addEventListener('scroll',spy,{passive:true});
@@ -446,7 +461,7 @@ $('heroSearch').addEventListener('submit',e=>{
   state.q=$('q').value=v.value;state.tag='все';state.view='list';
   v.blur();
   render();
-  $('words').scrollIntoView();
+  $('tools').scrollIntoView();
 });
 render();
 
@@ -495,6 +510,7 @@ function answer(btn,item){
   $('qNext').textContent=quiz.i+1<quiz.list.length?'Дальше':'Результат';
   $('qNext').hidden=false;
   $('qNext').focus({preventScroll:true});
+  $('qNext').scrollIntoView({block:'nearest'});
 }
 $('qNext').addEventListener('click',()=>{
   if(quiz.i>=quiz.list.length)return startQuiz(quiz.pool);
