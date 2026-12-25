@@ -332,3 +332,9 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
   .yt{padding:0 8px;margin-right:4px;}.yt span{display:none;}
   #channel .btn{grid-column:1/-1;}
 }
+/* Флаг у названия */
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap;}
+.logo img{width:44px;height:22px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.45);}
+@media(max-width:400px){.logo{gap:8px;font-size:1.3rem;}.logo img{width:36px;height:18px;}}
+@media(max-width:350px){.top .wrap{padding:0 12px;}.logo{gap:6px;font-size:1.1rem;}.logo img{width:30px;height:15px;}.get{padding:0 11px;}}
+@media(min-width:641px) and (max-width:860px){.yt span{display:none;}.yt{padding:0 8px;margin-right:2px;}.menu{gap:0;}.menu a{padding:9px 9px;}}
