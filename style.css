@@ -279,7 +279,7 @@ footer nav a{padding:8px 0;}
 #app .pc{display:none;}
 @media(hover:hover) and (pointer:fine){#app .pc{display:inline;}}
 #installHow{scroll-margin:90px;}
-.get{display:none;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:700;min-height:44px;padding:0 18px;}
+.get{display:none;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:700;min-height:48px;padding:0 24px;margin-top:14px;}
 @media(max-width:640px){#app .btn{grid-column:1/-1;}.get{display:block;}}
 
 /* Праздники */
@@ -304,9 +304,10 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .ln+.ln{border-top:1px solid var(--line);}
 .ln .verse.ru{line-height:1.76;}
 /* YouTube */
-.yt{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:8px;color:#fff;text-decoration:none;margin-left:auto;margin-right:10px;}
-.yt:hover{background:rgba(255,255,255,.12);}
-.yt svg{width:28px;height:20px;}
+.soc-top{display:flex;margin-left:auto;margin-right:10px;}
+.soc-top a{display:grid;place-items:center;width:44px;height:44px;border-radius:8px;}
+.soc-top a:hover{background:rgba(255,255,255,.12);}
+.soc-top svg{width:28px;height:28px;}
 #channel{padding:26px 0;background:var(--card);border-block:1px solid var(--line);}
 #channel .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 32px;align-items:center;}
 #channel h2{font-size:1.5rem;}
@@ -333,7 +334,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
   .ln .verse.ru{line-height:1.5;color:var(--soft);}
   .lines{padding:4px 18px;}
   .found{grid-template-columns:minmax(0,1fr);}
-  .yt{padding:0 8px;margin-right:4px;}.yt span{display:none;}
+  .soc-top{margin-right:-8px;}
   #channel .wrap,.soc{grid-template-columns:minmax(0,1fr);}
   .soc{gap:8px;}
 }
@@ -341,8 +342,8 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;}
 .logo img{width:44px;height:22px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.45);}
 @media(max-width:400px){.logo{gap:8px;font-size:1.3rem;}.logo img{width:36px;height:18px;}}
-@media(max-width:350px){.top .wrap{padding:0 12px;}.logo{gap:6px;font-size:1.1rem;}.logo img{width:30px;height:15px;}.get{padding:0 11px;}}
-@media(min-width:641px) and (max-width:860px){.yt span{display:none;}.yt{padding:0 8px;margin-right:2px;}.menu{gap:0;}.menu a{padding:9px 9px;}}
+@media(max-width:350px){.top .wrap{padding:0 12px;}.logo{gap:6px;font-size:1.1rem;}.logo img{width:30px;height:15px;}}
+@media(min-width:641px) and (max-width:860px){.soc-top{margin-right:2px;}.soc-top a{width:32px;}.top .wrap{padding:0 16px;}.logo{gap:7px;font-size:1.25rem;}.logo img{width:34px;height:17px;}.all summary{padding:9px 6px;white-space:nowrap;}.all summary::after{display:none;}.menu{gap:0;}.menu a{padding:9px 6px;}}
 
 /* Меню «Разделы» и общий подвал */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
