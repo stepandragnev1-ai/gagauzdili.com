@@ -1,3 +1,15 @@
+// Меню «Разделы»: закрывается по клику мимо, по Esc и после выбора
+(() => {
+  // Старые ссылки на разделы главной ведут на их новые страницы
+  const moved = {'#words': 'slovar.html', '#vocab': 'slovar.html', '#tools': 'slovar.html', '#calendar': 'kalendar.html', '#quiz': 'viktorina.html'};
+  const go = () => { if (/^\/(index\.html)?$/.test(location.pathname) && moved[location.hash]) location.replace(moved[location.hash]); };
+  go(); addEventListener('hashchange', go);
+  const all = document.querySelector('.all');
+  if (!all) return;
+  document.addEventListener('click', e => { if (all.open && (!all.contains(e.target) || e.target.closest('.panel a'))) all.open = false; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && all.open) { all.open = false; all.querySelector('summary').focus(); } });
+  all.addEventListener('toggle', () => document.body.classList.toggle('menu-open', all.open));
+})();
 // Установка сайта как приложения
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 (() => {
