@@ -308,10 +308,14 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
 .yt:hover{background:rgba(255,255,255,.12);}
 .yt svg{width:28px;height:20px;}
 #channel{padding:26px 0;background:var(--card);border-block:1px solid var(--line);}
-#channel .wrap{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:14px 20px;align-items:center;}
-#channel svg{width:62px;display:block;}
+#channel .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 32px;align-items:center;}
 #channel h2{font-size:1.5rem;}
-#channel p{color:var(--soft);}
+.soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.soc a{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;color:var(--soft);text-decoration:none;}
+.soc a:hover{border-color:var(--blue);background:var(--blue-soft);}
+.soc svg{width:44px;height:44px;flex:none;}
+.soc span{min-width:0;overflow-wrap:anywhere;line-height:1.3;}
+.soc b{display:block;color:var(--ink);}
 /* Найдено на сайте */
 .found{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px;}
 .found a{display:flex;flex-direction:column;justify-content:center;background:var(--blue-soft);border:1px solid transparent;border-radius:12px;padding:12px 18px;color:var(--ink);text-decoration:none;min-height:56px;overflow-wrap:anywhere;}
@@ -330,7 +334,8 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
   .lines{padding:4px 18px;}
   .found{grid-template-columns:minmax(0,1fr);}
   .yt{padding:0 8px;margin-right:4px;}.yt span{display:none;}
-  #channel .btn{grid-column:1/-1;}
+  #channel .wrap,.soc{grid-template-columns:minmax(0,1fr);}
+  .soc{gap:8px;}
 }
 /* Флаг у названия */
 .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;}
@@ -359,7 +364,7 @@ footer .foot nav{display:block;margin:0;}
 .foot b{display:block;color:var(--star);margin-bottom:4px;}
 .foot nav a{display:block;padding:7px 0;text-decoration:none;}
 .foot nav a:hover{text-decoration:underline;}
-footer>p{display:flex;justify-content:center;gap:24px;margin-bottom:12px;}
+footer>p{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-bottom:12px;}
 
 /* Главная: плитки, быстрый поиск, интересное */
 .try{margin-top:16px;color:#fff;}
