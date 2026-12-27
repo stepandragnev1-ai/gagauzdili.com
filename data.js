@@ -154,7 +154,7 @@ const topicList=[
   ['kolada.html#obychai','Зимние обычаи','Гадания, пирог с монетой, коза','обычаи традиции гадания гадать коза крещение kapra yordan adet'],
   ['frazy.html','Фразы','Поздороваться, поблагодарить, попрощаться','фразы разговорник привет здравствуйте добрый день утро вечер спасибо пожалуйста до свидания пока как дела selam merhaba'],
   ['frazy.html','Числа до тысячи','Считаем по-гагаузски','числа цифры счет считать сколько один два три четыре пять шесть семь восемь девять десять сто тысяча sayi bir iki uc'],
-  ['frazy.html#dni','Дни недели','Понедельник, вторник и другие','дни недели день неделя понедельник вторник среда четверг пятница суббота воскресенье сегодня вчера завтра afta gunneri'],
+  ['dni.html','Дни недели','Понедельник, вторник и другие','дни недели день неделя понедельник вторник среда четверг пятница суббота воскресенье сегодня вчера завтра afta gunneri'],
   ['molitvy.html','Молитвы','Отче наш, Символ веры, псалом','молитва молитвы молиться отче наш символ веры псалом тропарь бог церковь богородица dua dualar'],
   ['folklor.html','Пословицы','С переводом','пословицы пословица поговорки поговорка мудрость soleyis soleyislar'],
   ['folklor.html#bilmeyca','Загадки','С ответами','загадки загадка ответы bilmeyca bilmeycelar'],
@@ -280,7 +280,7 @@ function loadPages(done){
   if(done)pagesReady.push(done);
   if(pages)return;
   pages=[];
-  ['kolada','starina','folklor','pesni','chitaem','sela','prazdniki','slova','frazy','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
+  ['kolada','starina','folklor','pesni','chitaem','sela','prazdniki','slova','frazy','dni','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
     try{
       const doc=new DOMParser().parseFromString(await(await fetch(n+'.html')).text(),'text/html');
       const name=doc.querySelector('h1').textContent;
