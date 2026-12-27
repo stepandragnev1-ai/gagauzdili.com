@@ -591,3 +591,10 @@ body:has(#viewer[open]){overflow:hidden;}
 .ryad .ph:only-child{max-width:480px;}
 .ryad .ph img{border-radius:14px;}
 .ryad .ph figcaption{padding:8px 2px 0;}
+
+.hist{margin-top:14px;border-top:1px solid var(--line,#d9deee);padding-top:4px;}
+.hist summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none;color:#1b3faa;}
+.hist summary::-webkit-details-marker{display:none;}
+.hist summary::before{content:"+";font-size:1.3em;line-height:1;width:1em;text-align:center;}
+.hist[open] summary::before{content:"–";}
+.hist .yr{margin-top:10px;}
