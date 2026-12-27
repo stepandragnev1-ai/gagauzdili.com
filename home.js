@@ -2,11 +2,11 @@
 // ПРАЗДНИЧНЫЙ БЛОК: сам появляется 15 декабря и уходит после 15 января
 (()=>{
   const d=(now.getMonth()+1)*100+now.getDate();
-  const s=d===1231||d===101?['Eni Yılınız kutluca olsun!','С Новым годом! Впереди Рождество и Старый Новый год.','kolada.html','Колядки с переводом']
-    :d>=1215||d<=108?['Kolada geldi!','Рождество пришло! Рождественские песни и поздравления на гагаузском.','kolada.html#kolada','Колядки с переводом']
+  const s=d>=1215||d<=105?['Eni Yılınız kutluca olsun!','Allaa versin saalık, kısmet, bereket!','kartochki.html#otkrytki','Открытка для родных']
+    :d<=108?['Kolada geldi!','Рождество пришло! Рождественские песни и поздравления на гагаузском.','kolada.html#kolada','Колядки с переводом']
     :d<=115?['Hêy-hêy!','Старый Новый год! «Трака-трака», сурва и поздравления на гагаузском.','kolada.html#hey-hey','Хей-хей с переводом']:null;
   if(!s)return;
-  $('seasonG').textContent=s[0];$('seasonR').textContent=s[1];$('seasonGo').href=s[2];$('seasonGo').textContent=s[3];
+  $('seasonG').textContent=s[0];$('seasonR').textContent=s[1];$('seasonR').lang=/[а-я]/.test(s[1])?'ru':'gag';$('seasonGo').href=s[2];$('seasonGo').textContent=s[3];
   $('season').hidden=false;
 })();
 const dayList=words.filter(w=>w.meaning);
