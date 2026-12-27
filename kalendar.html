@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=f3ba24">
+<link rel="stylesheet" href="style.css?v=541eeb">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -40,18 +40,29 @@
 <div class="page-head"><div class="wrap"><h1>Календарь</h1><p>Названия месяцев рассказывают о природе, полевых работах и праздниках.</p></div></div>
 <div class="stitch" aria-hidden="true"></div>
 <section id="calendar"><div class="wrap">
-  <h2>Двенадцать месяцев</h2>
+  <h2>Перекидной календарь 2027</h2>
+  <p class="lead">Листайте пальцем или кнопками. Нажмите на месяц в списке, и откроется его лист.</p>
   <div class="cal">
     <div class="cal-fig">
-      <button class="cal-pic" id="calOpen" aria-label="Открыть календарь крупно"><img src="calendar.webp" width="719" height="1280" alt="Традиционный гагаузский календарь: двенадцать месяцев на гагаузском и русском языках"></button>
-      <p class="cal-hint">Нажмите, чтобы увеличить. <a href="kartochki.html">Скачать другие календари</a></p>
+      <div class="wall" id="wall" role="group" aria-label="Лист календаря">
+        <button class="sheet" id="sheet" aria-label="Открыть лист на весь экран"><img id="sheetImg" width="720" height="1280" src="cards/ay-01-b.webp" alt=""></button>
+        <div class="leaf" id="leaf" aria-hidden="true" hidden><img width="720" height="1280" alt=""></div>
+      </div>
+      <div class="wall-nav">
+        <button class="btn alt" id="wPrev" aria-label="Предыдущий месяц">‹</button>
+        <button class="btn" id="wOpen">На весь экран</button>
+        <button class="btn alt" id="wNext" aria-label="Следующий месяц">›</button>
+      </div>
+      <p class="sr" id="wSay" aria-live="polite"></p>
     </div>
     <ol class="months" id="months"></ol>
   </div>
-  <dialog id="calDialog" aria-label="Гагаузский календарь">
-    <button class="x" aria-label="Закрыть">×</button>
-    <img src="calendar.webp" width="719" height="1280" loading="lazy" alt="Традиционный гагаузский календарь">
-  </dialog>
+</div></section>
+<section id="drugie"><div class="wrap">
+  <h2>Выберите свой календарь</h2>
+  <p class="lead">На стену, на экран телефона или в подарок. Нажмите на картинку, чтобы рассмотреть.</p>
+  <div class="gal row"><figure class="card"><a href="cards/god-2027-vyshivka.jpg" target="_blank"><img src="cards/god-2027-vyshivka-m.webp" width="480" height="679" loading="lazy" alt="Гагаузский календарь на 2027 год с вышитой картинкой для каждого месяца"></a><figcaption>2027 год с вышивками</figcaption><p><a class="btn" href="cards/god-2027-vyshivka.jpg" download="gagauzdili-god-2027-vyshivka.jpg">Скачать</a><button class="btn alt share" data-f="cards/god-2027-vyshivka.jpg" hidden>Отправить</button></p></figure><figure class="card"><a href="cards/god-2027.jpg" target="_blank"><img src="cards/god-2027-m.webp" width="480" height="679" loading="lazy" alt="Гагаузский календарь на 2027 год: двенадцать месяцев, дни недели и праздники"></a><figcaption>2027 год с праздниками</figcaption><p><a class="btn" href="cards/god-2027.jpg" download="gagauzdili-god-2027.jpg">Скачать</a><button class="btn alt share" data-f="cards/god-2027.jpg" hidden>Отправить</button></p></figure><figure class="card"><a href="cards/otryvnoy.jpg" target="_blank"><img src="cards/otryvnoy-m.webp" width="480" height="853" loading="lazy" alt="Двенадцать месяцев на гагаузском и русском, листки по сезонам"></a><figcaption>Месяцы года</figcaption><p><a class="btn" href="cards/otryvnoy.jpg" download="gagauzdili-otryvnoy.jpg">Скачать</a><button class="btn alt share" data-f="cards/otryvnoy.jpg" hidden>Отправить</button></p></figure><figure class="card"><a href="cards/vyshityy.jpg" target="_blank"><img src="cards/vyshityy-m.webp" width="480" height="853" loading="lazy" alt="Ayların adları: названия месяцев на гагаузском и русском с вышитым узором"></a><figcaption>С вышитым узором</figcaption><p><a class="btn" href="cards/vyshityy.jpg" download="gagauzdili-vyshityy.jpg">Скачать</a><button class="btn alt share" data-f="cards/vyshityy.jpg" hidden>Отправить</button></p></figure><figure class="card"><a href="cards/tradicionnyy.jpg" target="_blank"><img src="cards/tradicionnyy-m.webp" width="480" height="855" loading="lazy" alt="Традиционный гагаузский календарь: двенадцать месяцев"></a><figcaption>Традиционный</figcaption><p><a class="btn" href="cards/tradicionnyy.jpg" download="gagauzdili-tradicionnyy.jpg">Скачать</a><button class="btn alt share" data-f="cards/tradicionnyy.jpg" hidden>Отправить</button></p></figure></div>
+  <a class="btn big" href="kartochki.html">Все карточки и открытки</a>
 </div></section>
 <section id="god"><div class="wrap">
   <h2>Праздники года</h2>
@@ -60,11 +71,12 @@
 </div></section>
 <section id="palka"><div class="wrap"><h2>Календарь на палке</h2><p class="lead" style="color:inherit">Около 1900 года в Бешалме крестьянин Тодур Кара показал Валентину Мошкову календарь, вырезанный на четырёхгранной палке крестиками и зарубками. Звали его «йортулук», «праздничник». Палка досталась хозяину от отца и деда и служила уже трём поколениям. Отдать её он не согласился ни за что, но вырезал для музея Академии наук точную копию.</p></div></section>
 <div class="wrap"><div class="src"><h2>Источники</h2><ul><li>Л. Великсар и др. Gagauz dili, учебник для 10 класса. Черновцы, «Букрек», 2018.</li><li>В. А. Мошков. Гагаузы Бендерского уезда. «Этнографическое обозрение», 1902, № 3, глава «Народный календарь».</li></ul></div>
-<nav class="next" aria-label="Что ещё почитать"><h2>Что ещё почитать</h2><div class="tiles"><a class="tile" href="prazdniki.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></i><b>Праздники</b><span>Хедерлез, Касым, Пасха</span></a><a class="tile" href="kolada.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.700 5.800 6.300.8-4.600 4.300 1.200 6.200-5.600-3.100-5.600 3.100 1.200-6.200L3 9.600l6.300-.8z"/></svg></i><b>Колядки и хей-хей</b><span>Песни и поздравления</span></a><a class="tile" href="kartochki.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.500" cy="9.500" r="1.800"/><path d="m4 18 5.500-5 3.500 3 3.500-4 4 4.500"/></svg></i><b>Фото&shy;карточки</b><span>Открытки и календари</span></a></div></nav></div>
+<nav class="next" aria-label="Что ещё почитать"><h2>Что ещё почитать</h2><div class="tiles"><a class="tile" href="prazdniki.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></i><b>Праздники</b><span>Хедерлез, Касым, Пасха</span></a><a class="tile" href="kolada.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.700 5.800 6.300.8-4.600 4.300 1.200 6.200-5.600-3.100-5.600 3.100 1.200-6.200L3 9.600l6.300-.8z"/></svg></i><b>Колядки и хей-хей</b><span>Песни и поздравления</span></a><a class="tile" href="viktorina.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></i><b>Викторина</b><span>Слова и традиции</span></a></div></nav></div>
 </main>
 <footer><div class="wrap foot"><nav aria-label="Язык"><b>Язык</b><a href="slovar.html">Словарь</a><a href="frazy.html">Фразы и числа</a><a href="folklor.html">Пословицы и загадки</a><a href="slova.html">Откуда слово</a></nav><nav aria-label="Традиции"><b>Традиции</b><a href="prazdniki.html">Праздники</a><a href="kolada.html">Колядки и хей-хей</a><a href="svadba.html">Свадьба</a><a href="kuhnya.html">Кухня</a><a href="dom.html">Дом и одежда</a><a href="horu.html">Хору</a><a href="primety.html">Приметы</a></nav><nav aria-label="История"><b>История</b><a href="istoriya.html">История народа</a><a href="lyudi.html">Известные люди</a><a href="starina.html">Старые тексты</a></nav><nav aria-label="Играть и смотреть"><b>Играть и смотреть</b><a href="viktorina.html">Викторина</a><a href="kalendar.html">Календарь</a><a href="kartochki.html">Фотокарточки</a></nav></div><p><a href="/#about">О проекте</a><a href="https://www.youtube.com/@GAGAUZ_WORLD" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@gagauz_dili_" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/gagauz.dili" target="_blank" rel="noopener">Instagram</a></p>Гагауз Дили. Сделано с любовью к родному языку</footer>
-<script src="data.js"></script>
-<script src="kalendar.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=c3f886"></script>
+<script src="prosmotr.js?v=1f0d0d"></script>
+<script src="kalendar.js?v=f5b78b"></script>
+<script src="app.js?v=ae6811"></script>
 </body>
 </html>
