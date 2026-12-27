@@ -674,3 +674,7 @@ html.big body{font-size:21.5px;}
 html.big main{overflow-x:clip;}
 
 .gal.dni .is-now{outline:4px solid var(--yellow,#FFD21F);outline-offset:6px;border-radius:12px;}
+.mesta{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0!important;padding:0;}.mesta li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:0;}
+#eshyo h3{margin-top:28px;}
+.doc .lis{margin:0;padding:8px 18px;background:#fff3c4;color:var(--ink);font-size:1rem;}
+.mesta+p{margin-top:12px;}
