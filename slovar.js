@@ -57,3 +57,6 @@ $('qClear').addEventListener('click',()=>{$('q').value='';search('');$('q').focu
 render();
 if(state.q)loadPages(()=>renderFound(state.q));else pagesReady.push(()=>{if(state.q){const n=renderFound(state.q);$('empty').hidden=shown.length>0||n>0;}});
 if(state.tag!=='все')document.querySelector('#tags [aria-pressed=true]').scrollIntoView({block:'nearest',inline:'center'});
+
+// Пришли из поиска: сразу показываем найденное
+if(new URLSearchParams(location.search).get('q'))requestAnimationFrame(()=>{const b=$('q').closest('.search');scrollTo({top:b.getBoundingClientRect().top+scrollY-76,behavior:'instant'});});
