@@ -4,8 +4,6 @@
   const key=t=>fold(t).replace(/ё/g,'е').replace(/й/g,'и').replace(/[^a-zа-яәöüçşţêə]/g,'');
   const keys=all.map(a=>[...a.querySelector('h2').childNodes].map(n=>key(n.textContent)).filter(Boolean));
   let d='';
-  const pics=[...document.querySelectorAll('.ph a')].map(a=>({a,file:a.getAttribute('href'),small:a.firstElementChild.getAttribute('src'),name:a.closest('.selo').querySelector('h2').firstChild.textContent.trim()+'. '+a.firstElementChild.alt,alt:a.firstElementChild.alt}));
-  pics.forEach(p=>p.a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const l=pics.filter(x=>x.a.closest('.selo')===p.a.closest('.selo'));Viewer.open(l,l.indexOf(p));}));
   const show=()=>{
     const v=$('q').value,q=key(v);let n=0;
     $('qClear').hidden=!v;
