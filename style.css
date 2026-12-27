@@ -598,3 +598,11 @@ body:has(#viewer[open]){overflow:hidden;}
 .hist summary::before{content:"+";font-size:1.3em;line-height:1;width:1em;text-align:center;}
 .hist[open] summary::before{content:"–";}
 .hist .yr{margin-top:10px;}
+
+.rows.fr li>.gz{display:block;font-size:1.25rem;line-height:1.3;}
+.den{margin:14px 0 0;}
+.days td .gz{display:inline;}
+.days td:nth-child(3) .gz{font-size:1.1rem;}
+.days tr.is-now td{background:#fff3c4;}
+.days td:first-child,.days td:nth-child(3){white-space:nowrap;}
+@media(max-width:480px){.days td:first-child{font-size:1.08rem;}.days td:nth-child(3) .gz{font-size:0.95rem;}.days td small{font-size:0.9rem;}}

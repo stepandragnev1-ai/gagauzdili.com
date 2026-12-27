@@ -35,3 +35,10 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').cat
   };
   addEventListener('appinstalled', hide);
 })();
+
+// Какой сегодня день по-гагаузски
+{
+  const n = new Date().getDay(), t = [['pazar','воскресенье'],['pazertesi','понедельник'],['salı','вторник'],['çarşamba','среда'],['perşembä','четверг'],['cumaa','пятница'],['cumertesi','суббота']][n];
+  document.querySelectorAll('[data-today]').forEach(e => { e.innerHTML = `<b class="gz" lang="gag">Büün ${t[0]}.</b> Сегодня ${t[1]}.`; });
+  document.querySelectorAll(`[data-day="${n}"]`).forEach(e => e.classList.add('is-now'));
+}
