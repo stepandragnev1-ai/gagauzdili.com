@@ -530,3 +530,16 @@ body:has(#viewer[open]){overflow:hidden;}
   .gal.row .card img{height:380px;width:auto;}
 }
 @media(max-width:640px){.v-bot .btn{flex:1;min-width:0;}.cal-fig{max-width:min(290px,46dvh);min-width:230px;}}
+
+/* Фамилии */
+.fams{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0;}
+.fams li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;}
+.fams b{font:700 1.4rem/1.2 var(--serif);color:var(--blue);margin-right:10px;overflow-wrap:anywhere;}
+.fams span{color:var(--soft);}
+.fams p{margin-top:4px;}
+.fam-found{margin-top:18px;}
+.fam-found .fams{margin:0;}
+.fam-found>p{margin-top:12px;}
+#iskat .search{max-width:640px;}
+@media(max-width:1000px){.fams{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:640px){.fams{grid-template-columns:minmax(0,1fr);gap:8px;}}

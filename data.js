@@ -172,6 +172,7 @@ const topicList=[
   ['horu.html','Хору: танцы и музыка','Танец, где знакомились','хору хоро хора танец танцы музыка инструменты скрипка кавал кобза horu kadinca turku'],
   ['primety.html','Приметы и поверья','Дорога, хлеб, погода, сглаз','приметы примета поверья поверье суеверия сглаз домовой сны сонник погода дождь клад дух змея nazar nisan'],
   ['istoriya.html','История гагаузов','От Буджака до наших дней','история происхождение кто такие гагаузы народ гагаузия буджак бессарабия болгария переселение комрат республика автономия флаг 1994 istoriya komrat avtonomiya'],
+  ['familii.html','Фамилии и имена','Что значит ваша фамилия','фамилия фамилии имя имена прозвище прозвища что значит моя фамилия laap оглу огло oglu азманоглу azmanoglu дулоглу duloglu делиоглу delioglu ташоглу taşoglu курдоглу kurdoglu кёроглу köroglu татароглу tataroglu ириоглу i̇rioglu бабоглу baboglu танасоглу tanasoglu яниоглу yanioglu тодороглу todoroglu митиоглу mitioglu попазоглу popazoglu железоглу jelezoglu кара kara карачобан karaçoban каратерзи karaterzi карабибер karabiber караяни karayani карайоргу karayorgu каравасили karavasili чобан çoban терзи terzi дюльгер dülger чилингир çilingir касап kasap бербер berber байрактар bayraktar сыртмач sırtmaç арабаджи arabacı бааджи baacı бакырджи bakırcı бузаджи buzacı дерменджи dermenci кавалджи kavalcı кеменчеджи kemençeci куюмджу kuyumcu орманджи ormancı хергеледжи hergeleci дювенджи düvenci мумджу mumcu тушчу tuşçu копушчу kopuşçu узун uzun сары sarı кырмызы kırmızı коджа koca топал topal балабан balaban алтыпармак altıparmak келеш keleş кула kula каранфил karanfil пелин pelin гагауз gagauz булгар bulgar тукан tukan арнаут arnaut урум urum маджар macar влах vlah сырбу sırbu черкес çerkes татар tatar молдован moldovan гайдарлы gaydarlı томайлы tomaylı баурчулу baurçulu дизгинджили dizgincili каварналы kavarnalı балчик balcık галаслы galaslı даалы daalı кройтор kroitor чеботарь çebotar чимпоеш çimpoeş трандафир trandafir кожукарь kojukar червен çerven пеев peev панчев pançev стоянов stoyanov танасогло бабогло попазогло кройтор чеботарь'],
   ['lyudi.html','Известные люди','Чакир, Карачобан, Бабоглу и другие','люди известные писатель писатели поэт поэты учёные ученые чакир танасоглу бабоглу карачобан кара чобан занет гайдаржи покровская маруневич мошков cakir tanasoglu baboglu coban zanet']
 ];
 // Любопытное для главной: текст и страница, где об этом рассказано
@@ -273,7 +274,7 @@ function loadPages(done){
   if(done)pagesReady.push(done);
   if(pages)return;
   pages=[];
-  ['kolada','starina','folklor','prazdniki','slova','frazy','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','kalendar'].forEach(async n=>{
+  ['kolada','starina','folklor','prazdniki','slova','frazy','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
     try{
       const doc=new DOMParser().parseFromString(await(await fetch(n+'.html')).text(),'text/html');
       const name=doc.querySelector('h1').textContent;
