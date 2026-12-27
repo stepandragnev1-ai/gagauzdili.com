@@ -1,6 +1,6 @@
 // Работа без интернета: страницы сначала из сети, при её отсутствии из памяти телефона
-const CACHE = 'gd-22';
-const FILES = ['/', '/kolada.html', '/starina.html', '/folklor.html', '/prazdniki.html', '/slova.html', '/frazy.html',
+const CACHE = 'gd-23';
+const FILES = ['/', '/kolada.html', '/starina.html', '/folklor.html', '/prazdniki.html', '/slova.html', '/frazy.html', '/dni.html',
   '/slovar.html', '/kalendar.html', '/viktorina.html', '/kuhnya.html', '/svadba.html', '/dom.html', '/horu.html', '/primety.html', '/molitvy.html', '/istoriya.html', '/lyudi.html', '/familii.html', '/sela.html', '/pesni.html', '/chitaem.html', '/kartochki.html',
   '/data.js', '/home.js', '/slovar.js', '/kalendar.js', '/viktorina.js', '/prosmotr.js', '/familii.js', '/sela.js', '/foto.js',
   '/style.css', '/app.js', '/manifest.webmanifest', '/flag.webp', '/calendar.webp', '/wolf-192.png', '/wolf-tab.png',
