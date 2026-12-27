@@ -172,8 +172,11 @@ const topicList=[
   ['horu.html','Хору: танцы и музыка','Танец, где знакомились','хору хоро хора танец танцы музыка инструменты скрипка кавал кобза horu kadinca turku'],
   ['primety.html','Приметы и поверья','Дорога, хлеб, погода, сглаз','приметы примета поверья поверье суеверия сглаз домовой сны сонник погода дождь клад дух змея nazar nisan'],
   ['istoriya.html','История гагаузов','От Буджака до наших дней','история происхождение кто такие гагаузы народ гагаузия буджак бессарабия болгария переселение комрат республика автономия флаг 1994 istoriya komrat avtonomiya'],
+  ['sela.html','Сёла и города','Фото, история и что посмотреть','села село сёла город города деревня комрат чадыр лунга вулканешты авдарма баурчи бешалма бешгёз буджак гайдар дезгинжа джолтай етулия казаклия карбалия кириет кирсово конгаз копчак котовское киселия светлый томай ферапонтьевка конгазчик чишмикёй чишмикиой чок майдан котловина болбока дмитровка александровка трояны виноградовка курчу кубей украина одесса komrat kongaz fotos фото достопримечательности музей храм церковь'],
+  ['pesni.html','Песни и стихи','Старинные песни с переводом','песня песни стих стихи стишки стихотворение тексты песен oglan оглан turku maani маани мани детские колыбельная chekirga'],
+  ['chitaem.html','Читаем в оригинале','Сказка, рассказ и Чакир на гагаузском','сказка сказки masal рассказ очерк эссе читать текст тексты оригинал garga ворона дастан камбер'],
   ['familii.html','Фамилии и имена','Что значит ваша фамилия','фамилия фамилии имя имена прозвище прозвища что значит моя фамилия laap оглу огло oglu азманоглу azmanoglu дулоглу duloglu делиоглу delioglu ташоглу taşoglu курдоглу kurdoglu кёроглу köroglu татароглу tataroglu ириоглу i̇rioglu бабоглу baboglu танасоглу tanasoglu яниоглу yanioglu тодороглу todoroglu митиоглу mitioglu попазоглу popazoglu железоглу jelezoglu кара kara карачобан karaçoban каратерзи karaterzi карабибер karabiber караяни karayani карайоргу karayorgu каравасили karavasili чобан çoban терзи terzi дюльгер dülger чилингир çilingir касап kasap бербер berber байрактар bayraktar сыртмач sırtmaç арабаджи arabacı бааджи baacı бакырджи bakırcı бузаджи buzacı дерменджи dermenci кавалджи kavalcı кеменчеджи kemençeci куюмджу kuyumcu орманджи ormancı хергеледжи hergeleci дювенджи düvenci мумджу mumcu тушчу tuşçu копушчу kopuşçu узун uzun сары sarı кырмызы kırmızı коджа koca топал topal балабан balaban алтыпармак altıparmak келеш keleş кула kula каранфил karanfil пелин pelin гагауз gagauz булгар bulgar тукан tukan арнаут arnaut урум urum маджар macar влах vlah сырбу sırbu черкес çerkes татар tatar молдован moldovan гайдарлы gaydarlı томайлы tomaylı баурчулу baurçulu дизгинджили dizgincili каварналы kavarnalı балчик balcık галаслы galaslı даалы daalı кройтор kroitor чеботарь çebotar чимпоеш çimpoeş трандафир trandafir кожукарь kojukar червен çerven пеев peev панчев pançev стоянов stoyanov танасогло бабогло попазогло кройтор чеботарь'],
-  ['lyudi.html','Известные люди','Чакир, Карачобан, Бабоглу и другие','люди известные писатель писатели поэт поэты учёные ученые чакир танасоглу бабоглу карачобан кара чобан занет гайдаржи покровская маруневич мошков cakir tanasoglu baboglu coban zanet']
+  ['lyudi.html','Известные люди','Чакир, Карачобан, Бабоглу и другие','люди известные писатель писатели поэт поэты учёные ученые чакир кёся кеся курогло колса филев савастин тукан филиогло чеботарь губогло заврак художник композитор певица поэт танасоглу бабоглу карачобан кара чобан занет гайдаржи покровская маруневич мошков cakir tanasoglu baboglu coban zanet']
 ];
 // Любопытное для главной: текст и страница, где об этом рассказано
 const facts=[
@@ -181,8 +184,8 @@ const facts=[
   ['Сват, войдя в дом невесты, первым делом мешал кочергой золу в очаге. Хозяева сразу понимали, зачем он пришёл, но делали вид, что не догадываются.','svadba.html#svaty'],
   ['Муку для свадебного хлеба просеивали через три сита сразу. «Сито порвалось!» — кричали девушки, и гости бросали монеты «на заплату».','svadba.html#hamur'],
   ['Утром в день венчания жених не застёгивал на одежде ни одной пуговицы, чтобы его не околдовали.','svadba.html#voskresenye'],
-  ['Чтобы сквасить молоко, в него клали несколько серебряных монет.','kuhnya.html#moloko'],
-  ['Готовую мамалыгу выкладывали на доску и резали не ножом, а ниткой.','kuhnya.html#kashi'],
+  ['В Баурчи и Чадыр-Лунге помнят, как девочки ходили по дворам и песней просили дождь, а хозяйки обливали их водой.','pesni.html#dojd'],
+  ['Бешалма значит «пять яблонь»: их нашли первые жители.','sela.html#beshalma'],
   ['Гагаузы звали завтрак «утренним хлебом», а ужин — «вечерним хлебом».','kuhnya.html#hleb'],
   ['Верили, что счастье дома бережёт домашний дух в образе змеи. Убить её — погубить дом.','primety.html#dom'],
   ['Если уезжающего ждали назад, вслед ему бросали камень.','primety.html#doroga'],
@@ -192,7 +195,7 @@ const facts=[
   ['Цветок на шапке справа значил «люблю», слева — «не люблю».','horu.html#yazyk-cvetka'],
   ['У хорошего хозяина было два дома: в маленькой кухне жила вся семья, а чистый дом берегли для гостей.','dom.html#dom'],
   ['Отцовский дом доставался младшему сыну, поэтому он считался самым завидным женихом.','dom.html#dom'],
-  ['Девушка на свадьбе надевала красный платок, и в песнях невесту зовут «красноплаточной».','dom.html#zhenskiy'],
+  ['Невеста на гагаузской свадьбе шла под красным платком.','dom.html#zhenskiy'],
   ['Первый алфавит для гагаузского утвердили только 30 июля 1957 года.','istoriya.html#y1957'],
   ['Музей в Бешалме в 1966 году создал поэт и режиссёр Дмитрий Карачобан: он сам был и директором, и художником, и фотографом.','lyudi.html#karachoban'],
   ['Крестьянин Тодур Кара из Бешалмы хранил календарь, вырезанный зарубками на палке. Он служил уже трём поколениям семьи.','kalendar.html#palka'],
@@ -274,14 +277,14 @@ function loadPages(done){
   if(done)pagesReady.push(done);
   if(pages)return;
   pages=[];
-  ['kolada','starina','folklor','prazdniki','slova','frazy','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
+  ['kolada','starina','folklor','pesni','chitaem','sela','prazdniki','slova','frazy','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
     try{
       const doc=new DOMParser().parseFromString(await(await fetch(n+'.html')).text(),'text/html');
       const name=doc.querySelector('h1').textContent;
-      doc.querySelectorAll('main section').forEach(s=>s.querySelectorAll('li,.ln,.riddle,tr,.fest,.step,.dish,.man,p:not(li p,.fest p,.riddle p,.step p,.dish p,.man p)').forEach(e=>{
+      doc.querySelectorAll('main section').forEach(s=>s.querySelectorAll('li:not(.selo li),.ln,.riddle,tr,.fest,.step,.dish,.man,.selo .tx,p:not(li p,.fest p,.riddle p,.step p,.dish p,.man p,.selo p)').forEach(e=>{
         const kids=[...e.children].map(c=>c.textContent.trim()).filter(Boolean);
-        const text=(e.matches('.ln,tr,.fest,.step,.dish,.man')?kids.join(' — '):e.textContent.replace('Показать ответ',' — ')).replace(/\s+/g,' ').trim();
-        if(text)pages.push({url:n+'.html#'+(e.id||s.id),name,text,keys:split(text)});
+        const text=(e.matches('.ln,tr,.fest,.step,.dish,.man,.selo .tx')?kids.join(' — '):e.textContent.replace('Показать ответ',' — ')).replace(/\s+/g,' ').trim();
+        if(text)pages.push({url:n+'.html#'+(e.id||e.closest('.selo')?.id||s.id),name,text,keys:split(text)});
       }));
       pagesReady.forEach(f=>f());
     }catch(e){}
