@@ -1,8 +1,8 @@
 // Работа без интернета: страницы сначала из сети, при её отсутствии из памяти телефона
-const CACHE = 'gd-5';
+const CACHE = 'gd-6';
 const FILES = ['/', '/kolada.html', '/starina.html', '/folklor.html', '/prazdniki.html', '/slova.html', '/frazy.html',
-  '/slovar.html', '/kalendar.html', '/viktorina.html', '/kuhnya.html', '/svadba.html', '/dom.html', '/horu.html', '/primety.html', '/istoriya.html', '/lyudi.html', '/kartochki.html',
-  '/data.js', '/home.js', '/slovar.js', '/kalendar.js', '/viktorina.js', '/prosmotr.js',
+  '/slovar.html', '/kalendar.html', '/viktorina.html', '/kuhnya.html', '/svadba.html', '/dom.html', '/horu.html', '/primety.html', '/istoriya.html', '/lyudi.html', '/familii.html', '/kartochki.html',
+  '/data.js', '/home.js', '/slovar.js', '/kalendar.js', '/viktorina.js', '/prosmotr.js', '/familii.js',
   '/style.css', '/app.js', '/manifest.webmanifest', '/flag.webp', '/calendar.webp', '/wolf-192.png', '/wolf-tab.png',
   '/legenda-1902.webp', '/hederlez-1902.webp', '/moshkov-1902.webp'];
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
