@@ -42,3 +42,34 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').cat
   document.querySelectorAll('[data-today]').forEach(e => { e.innerHTML = `<b class="gz" lang="gag">Büün ${t[0]}.</b> Сегодня ${t[1]}.`; });
   document.querySelectorAll(`[data-day="${n}"]`).forEach(e => e.classList.add('is-now'));
 }
+
+// Поиск с любой страницы, кнопка «Наверх», крупный текст
+(() => {
+  const d = document, root = d.documentElement;
+  const box = d.createElement('dialog');
+  box.id = 'poisk'; box.setAttribute('aria-label', 'Поиск по сайту');
+  box.innerHTML = '<form action="slovar.html" role="search"><label for="pq">Что найти?</label><div><input type="search" id="pq" name="q" enterkeyhint="search" autocomplete="off" placeholder="Например, свадьба"><button class="btn">Найти</button></div><p>Можно по-русски и по-гагаузски: <a href="slovar.html?q=хлеб">хлеб</a> <a href="slovar.html?q=молитва">молитва</a> <a href="slovar.html?q=понедельник">понедельник</a></p></form><button class="btn alt" id="pClose">Закрыть</button>';
+  d.body.append(box);
+  d.querySelectorAll('[data-find]').forEach(b => b.addEventListener('click', e => {
+    if (!box.showModal) return;
+    e.preventDefault(); const all = d.querySelector('.all'); if (all) all.open = false;
+    box.showModal(); d.getElementById('pq').focus();
+  }));
+  d.getElementById('pClose').onclick = () => box.close();
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
+  box.querySelector('form').addEventListener('submit', e => { if (!d.getElementById('pq').value.trim()) { e.preventDefault(); d.getElementById('pq').focus(); } });
+  const up = d.createElement('button');
+  up.id = 'up'; up.type = 'button'; up.textContent = '↑ Наверх'; up.hidden = true;
+  up.onclick = () => { scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); };
+  d.body.append(up);
+  const see = () => { up.hidden = scrollY < innerHeight * 1.5; };
+  addEventListener('scroll', see, {passive: true}); see();
+  // Крупный текст: выбор запоминается
+  const place = d.querySelector('.page-head .wrap > :last-child') || d.querySelector('.try'); if (!place) return;
+  const big = d.createElement('button'); big.type = 'button'; big.className = 'krupno';
+  const set = on => { root.classList.toggle('big', on); big.textContent = on ? 'Обычный текст' : 'Крупный текст'; };
+  let on = false; try { on = localStorage.krupno === '1'; } catch {}
+  set(on);
+  big.onclick = () => { on = !on; set(on); try { localStorage.krupno = on ? '1' : '0'; } catch {} };
+  place.after(big);
+})();

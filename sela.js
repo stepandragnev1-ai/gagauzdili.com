@@ -13,5 +13,6 @@
   btns.forEach(b=>b.addEventListener('click',()=>{d=b.dataset.d;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));show();}));
   $('q').addEventListener('input',()=>{if(d){d='';btns.forEach((x,i)=>x.setAttribute('aria-pressed',!i));}show();});
   $('q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur();});
+  document.querySelectorAll('.vse a').forEach(a=>a.addEventListener('click',()=>{$('q').value='';d='';btns.forEach((x,i)=>x.setAttribute('aria-pressed',!i));show();a.closest('details').open=false;}));
   $('qClear').addEventListener('click',()=>{$('q').value='';show();$('q').focus();});
 })();
