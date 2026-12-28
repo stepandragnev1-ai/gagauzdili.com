@@ -597,6 +597,7 @@ body:has(#viewer[open]){overflow:hidden;}
 .hist summary::-webkit-details-marker{display:none;}
 .hist summary::before{content:"+";font-size:1.3em;line-height:1;width:1em;text-align:center;}
 .hist[open] summary::before{content:"–";}
+.man .hist ul{padding-left:22px;margin:4px 0 8px;}
 .hist .yr{margin-top:10px;}
 
 .rows.fr li>.gz{display:block;font-size:1.25rem;line-height:1.3;}
