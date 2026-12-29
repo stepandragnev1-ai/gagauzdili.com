@@ -174,6 +174,10 @@ const topicList=[
   ['dom.html','Дом и одежда','Дом, очаг, ковры, наряды','дом изба хата очаг печь ковёр ковры ковер одежда костюм наряд платок украшения ткачество кушак фартук ev kilim ruba fistan cember'],
   ['horu.html','Танцы и музыка: хору','Танец, где знакомились','хору хоро хора танец танцы музыка инструменты скрипка кавал кобза horu kadinca turku'],
   ['primety.html','Приметы и поверья','Дорога, хлеб, погода, сглаз','приметы примета поверья поверье суеверия сглаз домовой сны сонник погода дождь клад дух змея nazar nisan'],
+  ['versii.html','Откуда пришли гагаузы','Семь версий: за и против','происхождение гагаузов версии откуда гагаузы предки узы огузы куманы половцы печенеги болгары булгары греки сельджуки султан кейкавус днк генетика'],
+  ['dokumenty.html','Гагаузы в документах','Старые книги, списки и газеты','документы документ архив старые книги газета перепись список источник добруджа варна каварна зихна иречек чакир'],
+  ['kogda-yazyk.html','Когда язык стал родным','Что пишут языковеды','гагаузский язык происхождение языка тюркский турецкий куманский языковеды ковальский покровская мудрак аллах'],
+  ['nahodki.html','Все находки по годам','Полный список с источниками','находки источники ссылки годы хроника перепись документы ватикан османские'],
   ['istoriya.html','История гагаузов','От Буджака до наших дней','история происхождение кто такие гагаузы народ гагаузия буджак бессарабия болгария переселение комрат республика автономия флаг 1994 istoriya komrat avtonomiya'],
   ['sela.html#eshyo','Гагаузы в других странах','Болгария, Греция, Румыния, Бразилия','болгария греция румыния турция бразилия украина за границей диаспора страны болгарево каварна турион зихни вама веке'],
   ['sela.html','Сёла и города','Фото, история и что посмотреть','села село сёла город города деревня комрат чадыр лунга вулканешты авдарма баурчи бешалма бешгёз буджак гайдар дезгинжа джолтай етулия казаклия карбалия кириет кирсово конгаз копчак котовское киселия светлый томай ферапонтьевка конгазчик чишмикёй чишмикиой чок майдан котловина болбока дмитровка александровка трояны виноградовка курчу кубей украина одесса komrat kongaz fotos фото достопримечательности музей храм церковь'],
@@ -281,13 +285,13 @@ function loadPages(done){
   if(done)pagesReady.push(done);
   if(pages)return;
   pages=[];
-  ['kolada','starina','folklor','pesni','chitaem','sela','prazdniki','slova','frazy','dni','kuhnya','svadba','dom','horu','primety','istoriya','lyudi','familii','kalendar'].forEach(async n=>{
+  ['kolada','starina','folklor','pesni','chitaem','sela','prazdniki','slova','frazy','dni','kuhnya','svadba','dom','horu','primety','istoriya','versii','dokumenty','kogda-yazyk','nahodki','lyudi','familii','kalendar'].forEach(async n=>{
     try{
       const doc=new DOMParser().parseFromString(await(await fetch(n+'.html')).text(),'text/html');
       const name=doc.querySelector('h1').textContent;
-      doc.querySelectorAll('main section').forEach(s=>s.querySelectorAll('li:not(.selo li),.ln,.riddle,tr,.fest,.step,.dish,.man,.selo .tx,p:not(li p,.fest p,.riddle p,.step p,.dish p,.man p,.selo p)').forEach(e=>{
+      doc.querySelectorAll('main section').forEach(s=>s.querySelectorAll('li:not(.selo li),.ln,.riddle,tr,.zap,.fest,.step,.dish,.man,.selo .tx,p:not(li p,.zap p,.fest p,.riddle p,.step p,.dish p,.man p,.selo p)').forEach(e=>{
         const kids=[...e.children].map(c=>c.textContent.trim()).filter(Boolean);
-        const text=(e.matches('.ln,tr,.fest,.step,.dish,.man,.selo .tx')?kids.join(' — '):e.textContent.replace('Показать ответ',' — ')).replace(/\s+/g,' ').trim();
+        const text=(e.matches('.ln,tr,.zap,.fest,.step,.dish,.man,.selo .tx')?kids.join(' — '):e.textContent.replace('Показать ответ',' — ')).replace(/\s+/g,' ').trim();
         if(text)pages.push({url:n+'.html#'+(e.id||e.closest('.selo')?.id||s.id),name,text,keys:split(text)});
       }));
       pagesReady.forEach(f=>f());
