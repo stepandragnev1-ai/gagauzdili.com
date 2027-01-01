@@ -1,5 +1,5 @@
 // Работа без интернета: страницы сначала из сети, при её отсутствии из памяти телефона
-const CACHE = 'gd-33';
+const CACHE = 'gd-34';
 const FILES = ['/', '/kolada.html', '/starina.html', '/folklor.html', '/prazdniki.html', '/slova.html', '/frazy.html', '/dni.html',
   '/slovar.html', '/kalendar.html', '/viktorina.html', '/kuhnya.html', '/svadba.html', '/dom.html', '/horu.html', '/primety.html', '/molitvy.html', '/istoriya.html', '/versii.html', '/dokumenty.html', '/kogda-yazyk.html', '/nahodki.html', '/lyudi.html', '/familii.html', '/sela.html', '/karta-syol.html', '/gagauzskie-syola.html', '/pesni.html', '/chitaem.html', '/kartochki.html',
   '/data.js', '/home.js', '/slovar.js', '/kalendar.js', '/viktorina.js', '/prosmotr.js', '/familii.js', '/sela.js', '/foto.js',
